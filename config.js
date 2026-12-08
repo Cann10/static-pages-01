@@ -13,7 +13,7 @@ window.NEKOWAKE_CONFIG = {
   appStoreUrl: "",
 
   // 最終更新日（プライバシーポリシー表示用）。
-  privacyUpdated: "2026年9月28日"
+  privacyUpdated: "2026年12月9日"
 };
 
 // ---- 反映処理（編集不要） ----
