@@ -1,0 +1,15 @@
+/* 標準「シンプル」と同じ: 単色の背景、線で囲んだ白い紙、差し色は緑 1 色 */
+:root { color-scheme: light dark; --ink: #1C1F22; --sub: #575B5F; --line: #E1E2E3; --bg: #F3F4F5; --card: #FFFFFF; --accent: #12664F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #F2F3F4; --sub: #AAADB0; --line: #34383C; --bg: #141618; --card: #1E2124; --accent: #5FC8A4; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.8; }
+main { max-width: 720px; margin: 24px auto; padding: 24px 16px 40px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+@media (max-width: 752px) { main { margin: 0; border: 0; border-radius: 0; } }
+nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; }
+nav img { border-radius: 7px; }
+nav .brand { font-weight: 700; margin-right: auto; }
+a { color: var(--accent); text-underline-offset: 3px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 8px; }
+h2 { font-size: 1.05rem; margin: 32px 0 8px; }
+.muted, footer { color: var(--sub); font-size: .9rem; }
+footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 12px; }
