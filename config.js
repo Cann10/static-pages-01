@@ -4,7 +4,7 @@
  */
 window.NEKOWAKE_CONFIG = {
   // 問い合わせ先メールアドレス（必須・全アプリ共通）。プライバシーポリシー第8章・サポートページに反映される。
-  contactEmail: "cannappworks@gmail.com",
+  contactEmail: "tzw000008@gmail.com",
 
   // 運営者名（必須）。フッターとプライバシーポリシーに表示。
   operator: "Cann App Works",
@@ -13,7 +13,10 @@ window.NEKOWAKE_CONFIG = {
   appStoreUrl: "",
 
   // 最終更新日（プライバシーポリシー表示用）。
-  privacyUpdated: "2026年12月9日"
+  privacyUpdated: "2026年12月11日",
+
+  // 利用規約の更新日は、プライバシーポリシーの更新と分けて保持する。
+  termsUpdated: "2026年12月9日"
 };
 
 // ---- 反映処理（編集不要） ----
@@ -27,6 +30,7 @@ window.NEKOWAKE_CONFIG = {
   document.addEventListener("DOMContentLoaded", function () {
     textFill('[data-config="operator"]', c.operator);
     textFill('[data-config="privacyUpdated"]', c.privacyUpdated);
+    textFill('[data-config="termsUpdated"]', c.termsUpdated);
 
     document.querySelectorAll('[data-config="contactEmail"]').forEach(function (el) {
       if (!c.contactEmail) return;
